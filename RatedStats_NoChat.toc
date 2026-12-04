@@ -1,6 +1,6 @@
 ## Title: RatedStats - NoChat
-## Version: v1.01
-## Interface: 110207, 120000, 120001, 120005, 120105
+## Version: v1.02
+## Interface: 110207, 120000, 120001, 120005, 120105, 120107
 ## Notes: Blocks chat input while in PvP instances
 ## DefaultState: enabled
 ## Author: liamnap
